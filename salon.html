@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kimsoo Living — Le Salon</title>
+<meta name="claude:search" content="Second demonstration website for Kimsoo Living, a furniture design and interior architecture company in Morocco. French one-page site in an old-world jazz salon style: a swing film in a gilded frame, arched furniture portraits, a programme in acts and an appointment form.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="salon.css">
+</head>
+<body class="locked salon">
+
+<div id="gate">
+  <img src="assets/logo.png" alt="Kimsoo">
+  <p class="pres">présente</p>
+  <h2>Le Salon</h2>
+  <p>Mobilier design &amp; architecture d'intérieur</p>
+  <button class="btn" data-enter="son">Entrer au salon</button>
+  <button class="link" data-enter="muet">Entrer sans musique</button>
+</div>
+
+<header id="nav">
+  <button id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#collection">Boutique</a>
+    <a href="#services">Services</a>
+    <a href="#empreinte">Empreinte</a>
+    <a href="#maison">La Maison</a>
+    <a href="#rdv">Rendez-vous</a>
+  </nav>
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="Kimsoo Living"></a>
+  <button id="sound" aria-pressed="false" aria-label="Musique"><span class="bars"><b></b><b></b><b></b><b></b></span><em>Musique</em></button>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <video id="film" src="assets/film-salon.mp4" poster="assets/poster-salon.jpg" muted loop playsinline preload="auto"></video>
+  <div class="shade"></div>
+  <div class="ch" data-from="0.5" data-to="7.6"><small>Nouvelle collection</small><span>L'art du design<br>contemporain</span><p>Découvrez notre sélection de mobilier alliant élégance et confort pour sublimer votre intérieur.</p><a class="more" href="#collection">Découvrir la boutique</a></div>
+  <div class="ch" data-from="8.4" data-to="15.6"><small>Architecture d'intérieur</small><span>Créateurs<br>d'espaces uniques</span><p>Notre équipe d'experts conçoit des intérieurs sur mesure qui reflètent votre personnalité.</p><a class="more" href="#empreinte">Nos réalisations</a></div>
+  <div class="ch" data-from="16.4" data-to="23.6"><small>Événements Kimsoo</small><span>Les Rendez-vous<br>du Style</span><p>Rejoignez-nous lors de nos événements exclusifs et découvrez les dernières tendances du design.</p><a class="more" href="#evenements">Voir les événements</a></div>
+  <div class="ch final" data-from="25" data-to="31.5"><small>L'art de vivre</small><span>Créez votre espace<br>de vie idéal</span><a class="btn" href="#rdv">Prendre rendez-vous</a></div>
+  <div class="progress"><i id="bar"></i></div>
+  <a class="scroll" href="#manifeste">Découvrir</a>
+</section>
+
+<section id="manifeste" class="manifesto reveal">
+  <p class="kicker">Mobilier design &amp; architecture d'intérieur au Maroc</p>
+  <h1>Nous créons des espaces uniques alliant élégance et confort.</h1>
+  <p class="lead">Fondée avec la passion du beau et du fonctionnel, Kimsoo Living s'est imposée comme une référence du mobilier design au Maroc. Notre mission est de créer des espaces de vie qui allient élégance, confort et durabilité.</p>
+</section>
+
+<section class="promises">
+  <div><h3>Qualité premium</h3><p>Matériaux nobles et finitions d'exception</p></div>
+  <div><h3>Livraison offerte</h3><p>Dès 5 000 MAD, dans tout le Maroc</p></div>
+  <div><h3>Garantie 5 ans</h3><p>Sur tous nos produits</p></div>
+  <div><h3>30 jours</h3><p>Pour retourner un article</p></div>
+</section>
+
+<section id="services" class="services">
+  <div class="head reveal"><p class="kicker">Acte I · Nos services</p><h2>Des experts à votre service pour sublimer vos espaces</h2></div>
+  <div class="srv">
+    <ul id="srvList">
+      <li class="on" tabindex="0" data-img="srv-architecture"><h3>Architecture d'intérieur</h3><p>Conception d'espaces sur mesure, pour la maison comme pour le bureau.</p></li>
+      <li tabindex="0" data-img="srv-decoration"><h3>Décoration</h3><p>Aménagement et décoration, pièce par pièce.</p></li>
+      <li tabindex="0" data-img="srv-cuisine"><h3>Cuisine</h3><p>Design de cuisines modernes.</p></li>
+      <li tabindex="0" data-img="srv-dressing"><h3>Dressing</h3><p>Dressings et rangements dessinés à vos dimensions.</p></li>
+      <li tabindex="0" data-img="srv-tapisserie"><h3>Tapisserie</h3><p>Tapisserie et revêtements, matière choisie à la main.</p></li>
+      <li tabindex="0" data-img="srv-mural"><h3>Habillage mural</h3><p>Boiseries, panneaux et drapés qui réchauffent un mur.</p></li>
+    </ul>
+    <figure><img id="srvImg" src="assets/img/srv-architecture.jpg" alt=""></figure>
+  </div>
+</section>
+
+<section id="collection" class="collection">
+  <div class="head reveal"><p class="kicker">Acte II · La boutique</p><h2>Notre collection de mobilier d'exception</h2></div>
+  <div class="rail">
+    <article class="reveal"><figure><img src="assets/img/p-fauteuil-vert.jpg" alt="Fauteuil en velours vert" loading="lazy"></figure><h3>Fauteuil velours émeraude</h3><button data-piece="Fauteuil velours émeraude">Demander un devis</button></article>
+    <article class="reveal"><figure><img src="assets/img/p-canape-vert.jpg" alt="Canapé en velours vert" loading="lazy"></figure><h3>Canapé velours forêt</h3><button data-piece="Canapé velours forêt">Demander un devis</button></article>
+    <article class="reveal"><figure><img src="assets/img/p-fauteuil-capitonne.jpg" alt="Fauteuil capitonné" loading="lazy"></figure><h3>Fauteuil capitonné</h3><button data-piece="Fauteuil capitonné">Demander un devis</button></article>
+    <article class="reveal"><figure><img src="assets/img/p-banquette.jpg" alt="Banquette bordeaux et lampe en laiton" loading="lazy"></figure><h3>Banquette bordeaux</h3><button data-piece="Banquette bordeaux">Demander un devis</button></article>
+  </div>
+    <div class="cards reveal">
+    <div><small>Tendance</small><h3>Meilleures ventes</h3><p>Découvrez nos produits les plus populaires</p></div>
+    <div><small>Exclusif</small><h3>Exclusivités</h3><p>Éditions limitées et pièces uniques</p></div>
+    <div><small>Inspiration</small><h3>Idées cadeaux</h3><p>Trouvez le cadeau parfait</p></div>
+    <div><small>Offre</small><h3>Packs promo</h3><p>Offres groupées à prix réduits</p></div>
+  </div>
+  <p class="made reveal">Mobilier sur mesure : notre atelier de fabrication à Casablanca réalise des pièces selon vos spécifications.<br>Chaque pièce est sélectionnée avec soin pour son design, sa qualité de fabrication et ses matériaux nobles.</p>
+  <p class="cats reveal">Nouvelles créations <i>·</i> Meilleures ventes <i>·</i> Exclusivités <i>·</i> Idées cadeaux <i>·</i> Packs promo</p>
+</section>
+
+<section id="empreinte" class="empreinte">
+  <div class="head reveal"><p class="kicker">Acte III · Notre empreinte</p><h2>L'impact de nos réalisations</h2></div>
+  <div class="stats reveal">
+    <div><strong data-count="200">200</strong><span>Projets réalisés</span></div>
+    <div><strong data-count="150">150</strong><span>Clients satisfaits</span></div>
+    <div><strong data-count="15" class="noplus">15</strong><span>Années d'expérience</span></div>
+  </div>
+  <div class="worlds">
+    <div class="world reveal">
+      <figure><img src="assets/img/e-residence.jpg" alt="Grand salon résidentiel" loading="lazy"></figure>
+      <p class="kicker">Résidentiel</p><h3>Empreintes privées</h3><p>Résidences, villas et appartements.</p>
+    </div>
+    <div class="world reveal">
+      <figure><img src="assets/img/e-hotel.jpg" alt="Réception d'hôtel avec lustre en cristal" loading="lazy"></figure>
+      <p class="kicker">Professionnel</p><h3>Empreintes publiques</h3><p>Hôtels, restaurants et bureaux.</p>
+    </div>
+  </div>
+  <p class="note">Photographies d'ambiance — les réalisations Kimsoo prendront leur place.</p>
+</section>
+
+<section id="maison" class="house">
+  <figure class="reveal"><img src="assets/img/atelier.jpg" alt="Échantillons de matières et de tissus" loading="lazy"></figure>
+  <div class="reveal">
+    <p class="kicker">Acte IV · La Maison</p>
+    <h2>Un engagement durable</h2>
+    <p>Chez Kimsoo, la durabilité est au cœur de notre démarche. Nous sélectionnons des matériaux nobles et responsables pour créer des meubles qui traversent le temps. Notre atelier de Casablanca privilégie les circuits courts et les partenariats locaux pour réduire notre empreinte carbone.</p>
+    <dl>
+      <div><dt>100 %</dt><dd>bois certifié FSC</dd></div>
+      <div><dt>70 %</dt><dd>matériaux recyclés</dd></div>
+      <div><dt>0</dt><dd>plastique à usage unique</dd></div>
+    </dl>
+    <ul class="actions">
+      <li>Bois issu de forêts gérées durablement</li>
+      <li>Emballages 100 % recyclables</li>
+      <li>Peintures et vernis écologiques sans COV</li>
+      <li>Programme de reprise et recyclage de meubles anciens</li>
+      <li>Réduction des déchets de production de 50 %</li>
+    </ul>
+  </div>
+</section>
+
+<section id="parcours" class="story">
+  <div class="head reveal"><p class="kicker">Notre parcours</p><h2>L'excellence au service du design</h2>
+  <p class="lead">Depuis nos débuts, nous avons accompagné des centaines de familles et de professionnels dans la réalisation de leurs projets d'aménagement intérieur.</p></div>
+  <div class="people reveal">
+    <div><h3>Savoir-faire</h3><p>Excellence dans le savoir-faire artisanal</p></div>
+    <div><h3>Innovation</h3><p>Innovation dans le design contemporain</p></div>
+    <div><h3>Durabilité</h3><p>Respect de l'environnement et durabilité</p></div>
+    <div><h3>Service</h3><p>Service client d'exception</p></div>
+  </div>
+</section>
+
+<section class="team">
+  <div class="head reveal"><p class="kicker">Ceux qui dessinent chez vous</p><h2>Notre équipe</h2></div>
+  <div class="people reveal">
+    <div><h3>Thomas</h3><p>Fondateur &amp; CEO</p></div>
+    <div><h3>Dan</h3><p>Directeur artistique</p></div>
+    <div><h3>Majda</h3><p>Architecte d'intérieur</p></div>
+    <div><h3>Laila</h3><p>Responsable design</p></div>
+  </div>
+</section>
+
+<section id="evenements" class="events">
+  <img src="assets/img/e-restaurant.jpg" alt="" loading="lazy">
+  <div class="reveal">
+    <p class="kicker">Événements Kimsoo</p>
+    <h2>Les Rendez-vous du Style</h2>
+    <p>Rejoignez-nous lors de nos événements exclusifs et découvrez les dernières tendances du design.</p>
+  </div>
+</section>
+
+<section class="quotes">
+  <div class="head reveal"><p class="kicker">Témoignages</p><h2>Ce que disent nos clients</h2></div>
+  <div class="says reveal">
+    <blockquote><p>« Kimsoo a transformé notre salon en un espace magnifique. Le service est exceptionnel et les meubles sont d'une qualité remarquable. »</p><cite>Fatima Z. · Casablanca</cite></blockquote>
+    <blockquote><p>« Un accompagnement professionnel du début à la fin. L'équipe de design a parfaitement compris nos besoins et nos envies. »</p><cite>Ahmed B. · Rabat</cite></blockquote>
+    <blockquote><p>« Des pièces uniques qui apportent une touche d'élégance à notre intérieur. Je recommande vivement Kimsoo Living. »</p><cite>Sarah M. · Casablanca</cite></blockquote>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="head reveal"><p class="kicker">FAQ</p><h2>Questions fréquentes</h2></div>
+  <details><summary>Quels sont les délais de livraison ?</summary><p>De 5 à 15 jours ouvrables selon votre localisation. La livraison est gratuite pour toute commande supérieure à 5 000 MAD.</p></details>
+  <details><summary>Quelle est votre politique de retour ?</summary><p>Vous disposez de 30 jours après réception pour retourner un article, dans son emballage d'origine et en parfait état.</p></details>
+  <details><summary>Proposez-vous une garantie sur vos produits ?</summary><p>Oui, tous nos produits sont garantis 5 ans. Cette garantie couvre les défauts de fabrication et les vices cachés.</p></details>
+  <details><summary>Quels modes de paiement acceptez-vous ?</summary><p>Carte bancaire, virement bancaire et paiement à la livraison pour les commandes au Maroc.</p></details>
+  <details><summary>Comment prendre rendez-vous pour un service de design ?</summary><p>En ligne via notre page dédiée ou par téléphone. Un consultant vous sera assigné.</p></details>
+  <details><summary>Livrez-vous dans tout le Maroc ?</summary><p>Oui. Les frais de livraison sont calculés en fonction de votre localisation et du volume de la commande.</p></details>
+  <details><summary>Puis-je visiter votre showroom ?</summary><p>Bien sûr ! Nos showrooms de Casablanca et Rabat sont ouverts du lundi au samedi de 9 h à 19 h. Aucun rendez-vous nécessaire.</p></details>
+  <details><summary>Proposez-vous du mobilier sur mesure ?</summary><p>Oui, notre atelier de Casablanca réalise des pièces sur mesure selon vos spécifications. Contactez-nous pour un devis.</p></details>
+</section>
+
+<section id="rdv" class="rdv">
+  <div class="reveal">
+    <p class="kicker">Acte V · Rendez-vous</p>
+    <h2>Réservez une consultation avec nos experts</h2>
+    <p class="lead"><b>Showroom Casablanca</b><br>Boulevard Moulay Youssef</p>
+    <p class="lead"><b>Showroom Rabat</b><br>Avenue Mohammed V</p>
+    <p class="lead">Du lundi au samedi, de 9 h à 19 h<br>+212 5 22 00 00 00<br><a href="mailto:contact@kimsoo.ma">contact@kimsoo.ma</a></p>
+  </div>
+  <form id="form" class="reveal">
+    <label>Nom<input required name="nom" autocomplete="name"></label>
+    <label>Téléphone<input required name="tel" type="tel" autocomplete="tel"></label>
+    <label>Service souhaité<select id="projet" name="projet"><option>Architecture d'intérieur</option><option>Cuisine</option><option>Décoration</option><option>Dressing</option><option>Tapisserie</option><option>Habillage mural</option><option>Consultation générale</option><option>Devis mobilier</option></select></label>
+    <label>Date<input type="date" name="date"></label>
+    <label>Heure<select name="heure"><option>09:00</option><option>10:00</option><option>11:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option></select></label>
+    <label class="full">Showroom<select name="showroom"><option>Casablanca</option><option>Rabat</option></select></label>
+    <label class="full">Message<textarea name="msg" id="msg" rows="3"></textarea></label>
+    <button class="btn full">Confirmer le rendez-vous</button>
+    <p class="done full" id="done" hidden>Merci. Ceci est une démonstration : rien n'a été envoyé.</p>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <div class="news"><h3>Restez inspiré</h3><p>Inscrivez-vous à notre newsletter pour découvrir nos nouveautés et offres exclusives.</p>
+  <form onsubmit="event.preventDefault();this.querySelector('em').hidden=false"><input type="email" required placeholder="Votre e-mail" aria-label="Votre e-mail"><button class="btn">S'inscrire</button><em class="done" hidden>Démonstration : rien n'a été envoyé.</em></form></div>
+  <img src="assets/logo.png" alt="Kimsoo Living">
+  <p>Mobilier design et architecture d'intérieur au Maroc.</p>
+  <p class="promise">Livraison gratuite dès 5 000 MAD · Garantie 5 ans · Retour sous 30 jours · Paiement 100 % sécurisé</p>
+  <p class="note">Maquette de démonstration · © 2026 Kimsoo Living</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
