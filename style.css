@@ -142,14 +142,6 @@ footer img{width:170px;margin:0 auto 20px}
   .people{grid-template-columns:1fr 1fr}
   .people>div{border:0}
 }
-/* portrait screens: keep more of the room in frame */
-@media(max-aspect-ratio:3/4){
-  .hero video{height:64%;top:12%}
-  .shade{background:linear-gradient(180deg,transparent 60%,rgba(10,9,8,.4) 76%,transparent)}
-  .ch{bottom:11vh}
-  .ch.final{background:rgba(10,9,8,.5)}
-  .scroll{display:none}
-}
 @media(max-width:560px){
   #form{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr;gap:34px}

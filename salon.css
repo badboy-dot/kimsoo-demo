@@ -33,12 +33,6 @@
   .salon .srv{grid-template-columns:1fr}
   .salon .rail article:nth-child(even){margin-top:30px}
 }
-@media(max-aspect-ratio:3/4){
-  .salon .shade{background:linear-gradient(180deg,transparent 60%,rgba(10,6,5,.4) 76%,transparent)}
-  .salon .ch{bottom:9vh}
-  .salon .ch.final{bottom:0}
-  .salon .progress{left:12vw;right:12vw;bottom:5vh}
-}
 .salon .ch p{margin-inline:auto}
 .salon .ch{bottom:9vh}
 .salon .cards>div{background:#ece4d2}

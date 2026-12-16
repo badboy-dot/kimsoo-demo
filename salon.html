@@ -2,12 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Kimsoo Living — Le Salon</title>
 <meta name="claude:search" content="Second demonstration website for Kimsoo Living, a furniture design and interior architecture company in Morocco. French one-page site in an old-world jazz salon style: a swing film in a gilded frame, arched furniture portraits, a programme in acts and an appointment form.">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="salon.css">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="salon.css?v=3">
+<link rel="stylesheet" href="phone.css?v=3">
 </head>
 <body class="locked salon">
 
@@ -36,7 +37,7 @@
 <main id="top">
 
 <section class="hero">
-  <video id="film" src="assets/film-salon.mp4" poster="assets/poster-salon.jpg" muted loop playsinline preload="auto"></video>
+  <video id="film" data-wide="assets/film-salon" data-tall="assets/film-salon-m" data-poster="assets/poster-salon" muted loop playsinline preload="auto"></video>
   <div class="shade"></div>
   <div class="ch" data-from="0.5" data-to="7.6"><small>Nouvelle collection</small><span>L'art du design<br>contemporain</span><p>Découvrez notre sélection de mobilier alliant élégance et confort pour sublimer votre intérieur.</p><a class="more" href="#collection">Découvrir la boutique</a></div>
   <div class="ch" data-from="8.4" data-to="15.6"><small>Architecture d'intérieur</small><span>Créateurs<br>d'espaces uniques</span><p>Notre équipe d'experts conçoit des intérieurs sur mesure qui reflètent votre personnalité.</p><a class="more" href="#empreinte">Nos réalisations</a></div>
@@ -207,6 +208,8 @@
 
 </main>
 
+<a id="cta" href="#rdv">Prendre rendez-vous</a>
+
 <footer>
   <div class="news"><h3>Restez inspiré</h3><p>Inscrivez-vous à notre newsletter pour découvrir nos nouveautés et offres exclusives.</p>
   <form onsubmit="event.preventDefault();this.querySelector('em').hidden=false"><input type="email" required placeholder="Votre e-mail" aria-label="Votre e-mail"><button class="btn">S'inscrire</button><em class="done" hidden>Démonstration : rien n'a été envoyé.</em></form></div>
@@ -216,6 +219,6 @@
   <p class="note">Maquette de démonstration · © 2026 Kimsoo Living</p>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

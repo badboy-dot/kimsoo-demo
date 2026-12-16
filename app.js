@@ -2,6 +2,11 @@ document.documentElement.classList.add('js');
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const film = $('#film'), sound = $('#sound'), bar = $('#bar'), chapters = $$('.ch');
 
+// upright screens get the film that was framed for them
+const tall = matchMedia('(max-aspect-ratio:3/4)').matches, narrow = matchMedia('(max-width:760px)').matches;
+film.poster = film.dataset.poster + (tall ? '-m.jpg' : '.jpg');
+film.src = (tall ? film.dataset.tall : film.dataset.wide) + '.mp4';
+
 function setSound(on) {
   film.muted = !on;
   sound.setAttribute('aria-pressed', on);
@@ -27,7 +32,7 @@ sound.onclick = () => setSound(film.muted);
 addEventListener('scroll', () => $('#nav').classList.toggle('solid', scrollY > 60), { passive: true });
 
 const menu = $('#menu'), burger = $('#burger');
-const openMenu = v => { menu.classList.toggle('open', v); burger.setAttribute('aria-expanded', v); $('#nav').classList.toggle('solid', v || scrollY > 60); };
+const openMenu = v => { menu.classList.toggle('open', v); $('#nav').classList.toggle('open', v); document.body.classList.toggle('locked', v); burger.setAttribute('aria-expanded', v); $('#nav').classList.toggle('solid', v || scrollY > 60); };
 burger.onclick = () => openMenu(!menu.classList.contains('open'));
 menu.onclick = () => openMenu(false);
 
@@ -35,10 +40,19 @@ const img = $('#srvImg');
 function pick(li) {
   if (li.classList.contains('on')) return;
   $$('#srvList li').forEach(x => x.classList.toggle('on', x === li));
+  if (narrow) return setTimeout(() => li.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 420);
   img.style.opacity = 0;
   setTimeout(() => { img.src = `assets/img/${li.dataset.img}.jpg`; img.style.opacity = 1; }, 350);
 }
 $$('#srvList li').forEach(li => ['mouseenter', 'click', 'focus'].forEach(e => li.addEventListener(e, () => pick(li))));
+
+// on a phone each service opens with its own picture underneath
+if (narrow) $$('#srvList li').forEach(li => li.insertAdjacentHTML('beforeend', `<img src="assets/img/${li.dataset.img}.jpg" alt="" loading="lazy">`));
+
+// booking button that follows the thumb, out of the way over the film and the form
+const cta = $('#cta');
+const showCta = () => { const f = $('#rdv').getBoundingClientRect(); cta.classList.toggle('show', scrollY > innerHeight * .8 && (f.top > innerHeight * .8 || f.bottom < 0)); };
+addEventListener('scroll', showCta, { passive: true });
 
 function count(el) {
   const end = +el.dataset.count, start = performance.now();
